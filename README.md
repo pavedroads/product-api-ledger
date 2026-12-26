@@ -12,6 +12,10 @@ This is the book of Paved Roads, an invented payments company, in double entry. 
 
 It belongs to the team Settlement. People never call it, only three of our apps do.
 
+![Three apps write into the ledger: payments, refunds and payouts, which also brings the figure of the bank. Entries are only added, never changed. Each workday at six in the morning the job daily-check compares them with that figure, and says in one sentence whether all is well.](docs/drawings/ledger.png)
+
+*Its source is [ledger.drawio](docs/drawings/ledger.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
+
 ## What it promises
 
 - An entry is in the book **once or not at all, never half**. Twenty callers at once and a crash in the middle change nothing about that.
